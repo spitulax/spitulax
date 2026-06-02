@@ -1,14 +1,15 @@
-## Hi there 👋
+## Hi there
 
-- 🔭 I’m currently working on my sleep schedule.
-- 🌱 I’m currently learning about myself.
-- 👯 ~~I’m looking to collaborate on society~~.
-- 🤔 I’m looking for help with my life.
-- 💬 Ask me about who I am.
-- 📫 How to reach me: Local politicians.
-- 😄 Pronouns: The 3rd person singular pronoun of your language (preferrably
-  masculine).
-- ⚡ Fun fact: My internet speed tops at less than 3MB/s.
+- I’m currently working on my sleep schedule.
+- I’m currently doubting myself and other people.
+- ~~I’m looking to collaborate with society~~.
+- I’m looking for help with my life.
+- Ask me about whether I care.
+- How to reach me: Local politicians.
+- Pronouns: The 3rd person singular pronoun of your language (preferrably masculine).
+- Fun fact: My name literally means "star".
+
+> Yeah, this is kind of cringe but at least it's not AI-generated corpo slop.
 
 ## My Coding Stats
 
@@ -36,6 +37,20 @@
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=spitulax&layout=compact&theme=catppuccin_latte&langs_count=10&card_width=400" alt="Most Used Languages" width="400" />
+</picture>
+
+<br>
+
+<picture>
+  <source
+    srcset="https://github-readme-stats-fast.vercel.app/api/wakatime/?username=spitulax&layout=compact&theme=catppuccin_mocha&langs_count=10&card_width=600"
+    media="(prefers-color-scheme: dark)"
+  />
+  <source
+    srcset="https://github-readme-stats-fast.vercel.app/api/wakatime/?username=spitulax&layout=compact&theme=catppuccin_latte&langs_count=10&card_width=600"
+    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+  />
+  <img src="https://github-readme-stats-fast.vercel.app/api/wakatime/?username=spitulax&layout=compact&theme=catppuccin_latte&langs_count=10&card_width=600" alt="Wakatime Stats" width="600" />
 </picture>
 
 <br>
