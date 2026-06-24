@@ -1,3 +1,7 @@
+<hr>
+<div align="center"><b>Wake me up when the AI bubble pops because I'm not looking at WHATEVER FUCK is happening to FOSS and the industry anymore</b></div>
+<hr>
+
 ## Hi there
 
 - I’m currently working on my sleep schedule.
@@ -8,8 +12,6 @@
 - How to reach me: Local politicians.
 - Pronouns: The 3rd person singular pronoun of your language (preferrably masculine).
 - Fun fact: My name literally means "star".
-
-> Yeah, this is kind of cringe but at least it's not AI-generated corpo slop.
 
 ## My Coding Stats
 
